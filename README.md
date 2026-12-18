@@ -264,7 +264,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Marcus Molinero - [linkedin](https://linkedin.com/in/marcus-molinero) - <marcus.molinero@bacula.com.br>
+Marcus Molinero - [linkedin](https://linkedin.com/in/marcus-molinero) - <marcusmolinero@nomaland.com.br>
 
 Project Link: [Bacula Community Molinux Install](https://github.com/molinux/bacula_molinux_install)
 
